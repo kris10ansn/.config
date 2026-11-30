@@ -254,7 +254,7 @@ _ccommit_reword() {
   done
 
   git update-ref -m "ccommit: set message" HEAD "${rewritten[$head]}" "$head" || return 1
-  git log -1 --format='Committed %h: %s' "${rewritten[$target]}"
+  git --no-pager log -1 --format='Committed %h: %s' "${rewritten[$target]}"
 }
 
 # Print the hash of a copy of <commit> with the message read from <msg_file>
