@@ -7,4 +7,5 @@
 /VSCodium/*backup
 !/VSCodium/User
 !/tmux
+!/pacman
 
